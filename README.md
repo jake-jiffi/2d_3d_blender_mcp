@@ -287,7 +287,7 @@ The winning prompt combines v08's two-phase approach with v02's explicit wall-pe
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/2d_3d_blender_mcp.git
+git clone https://github.com/jake-jiffi/2d_3d_blender_mcp.git
 cd 2d_3d_blender_mcp
 
 # Install Python dependencies
