@@ -1,0 +1,9 @@
+{
+  "enabledPlugins": {
+    "claudikins-automatic-context-manager@claudikins-marketplace": true,
+    "claudikins-grfp@claudikins-marketplace": true,
+    "claudikins-kernel@claudikins-marketplace": true,
+    "claudikins-klaus@claudikins-marketplace": true,
+    "claudikins-tool-executor@claudikins-marketplace": true
+  }
+}

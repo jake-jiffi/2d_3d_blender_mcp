@@ -1,0 +1,127 @@
+{
+  "method": "connected_components_4k",
+  "image_size": [
+    3904,
+    4416
+  ],
+  "red_bounds": {
+    "min_col": 617,
+    "max_col": 2180,
+    "min_row": 278,
+    "max_row": 4238
+  },
+  "components": [
+    {
+      "id": 2,
+      "area": 249894,
+      "bbox": [
+        617,
+        1095,
+        945,
+        3144
+      ],
+      "center": [
+        981.3824341520805,
+        2750.584699912763
+      ],
+      "orientation": "vertical",
+      "aspect_ratio": 3.3
+    },
+    {
+      "id": 1,
+      "area": 157857,
+      "bbox": [
+        785,
+        278,
+        1225,
+        1434
+      ],
+      "center": [
+        1400.3329532424916,
+        755.1339630171611
+      ],
+      "orientation": "blob",
+      "aspect_ratio": 1.2
+    },
+    {
+      "id": 7,
+      "area": 23181,
+      "bbox": [
+        1519,
+        3140,
+        351,
+        550
+      ],
+      "center": [
+        1620.3454121910186,
+        3468.559423665933
+      ],
+      "orientation": "blob",
+      "aspect_ratio": 1.6
+    },
+    {
+      "id": 6,
+      "area": 18703,
+      "bbox": [
+        1819,
+        3101,
+        362,
+        300
+      ],
+      "center": [
+        1967.5161204084907,
+        3214.71801315297
+      ],
+      "orientation": "blob",
+      "aspect_ratio": 1.2
+    },
+    {
+      "id": 4,
+      "area": 17811,
+      "bbox": [
+        2150,
+        2246,
+        30,
+        594
+      ],
+      "center": [
+        2164.50553029027,
+        2542.5497726124304
+      ],
+      "orientation": "vertical",
+      "aspect_ratio": 19.8
+    },
+    {
+      "id": 5,
+      "area": 17800,
+      "bbox": [
+        1536,
+        2260,
+        103,
+        755
+      ],
+      "center": [
+        1574.1902808988764,
+        2576.1758988764045
+      ],
+      "orientation": "vertical",
+      "aspect_ratio": 7.3
+    },
+    {
+      "id": 3,
+      "area": 17286,
+      "bbox": [
+        1685,
+        1874,
+        494,
+        111
+      ],
+      "center": [
+        1938.6616915422885,
+        1921.3472752516486
+      ],
+      "orientation": "horizontal",
+      "aspect_ratio": 4.5
+    }
+  ]
+}

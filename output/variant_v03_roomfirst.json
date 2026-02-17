@@ -1,0 +1,24 @@
+{
+  "variant": "v03_roomfirst",
+  "score": {
+    "total": 49.2,
+    "rooms_matched": 7,
+    "rooms_expected": 10,
+    "false_positives": ["KITCHEN", "ENS/WIR", "DINING"],
+    "kitchen_dining": 0,
+    "room_accuracy": 21.0,
+    "fp_penalty": -15,
+    "exterior_handling": 10,
+    "coords_non_negative": 5,
+    "perimeter_closes": 5,
+    "wall_connectivity": 8.2,
+    "wall_count": 10,
+    "scale_confidence": 5,
+    "openings": 5,
+    "ext_wall_count": 16,
+    "int_wall_count": 16,
+    "opening_count": 15
+  },
+  "elapsed": 191.4,
+  "error": null
+}

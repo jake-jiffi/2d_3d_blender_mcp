@@ -1,0 +1,24 @@
+{
+  "variant": "v02_openplan",
+  "score": {
+    "total": 63.9,
+    "rooms_matched": 9,
+    "rooms_expected": 10,
+    "false_positives": ["KITCHEN", "DINING"],
+    "kitchen_dining": 0,
+    "room_accuracy": 27.0,
+    "fp_penalty": -10,
+    "exterior_handling": 10,
+    "coords_non_negative": 5,
+    "perimeter_closes": 5,
+    "wall_connectivity": 9.9,
+    "wall_count": 10,
+    "scale_confidence": 5,
+    "openings": 5,
+    "ext_wall_count": 18,
+    "int_wall_count": 10,
+    "opening_count": 21
+  },
+  "elapsed": 141.3,
+  "error": null
+}

@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "source_image": "cropped.jpg",
+    "scale_reference_m": 5,
+    "total_floor_area_m2": 207
+  },
+  "rooms": [
+    {
+      "name": "Bed 2",
+      "x_min_m": 0.0,
+      "y_min_m": 0.0,
+      "width_m": 5.0,
+      "depth_m": 4.4,
+      "label_width_m": 5.0,
+      "label_depth_m": 4.4,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Deck South",
+      "x_min_m": 5.0,
+      "y_min_m": 0.0,
+      "width_m": 3.5,
+      "depth_m": 2.5,
+      "label_width_m": null,
+      "label_depth_m": null,
+      "is_exterior": true,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Entry",
+      "x_min_m": 5.0,
+      "y_min_m": 2.5,
+      "width_m": 2.5,
+      "depth_m": 1.9,
+      "label_width_m": null,
+      "label_depth_m": null,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Bed 3",
+      "x_min_m": 0.0,
+      "y_min_m": 4.4,
+      "width_m": 3.4,
+      "depth_m": 3.3,
+      "label_width_m": 3.4,
+      "label_depth_m": 3.3,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Bath",
+      "x_min_m": 0.0,
+      "y_min_m": 7.7,
+      "width_m": 3.3,
+      "depth_m": 1.8,
+      "label_width_m": null,
+      "label_depth_m": null,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Bed 4",
+      "x_min_m": 0.0,
+      "y_min_m": 9.5,
+      "width_m": 3.3,
+      "depth_m": 3.3,
+      "label_width_m": 3.3,
+      "label_depth_m": 3.3,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Living",
+      "x_min_m": 3.7,
+      "y_min_m": 4.4,
+      "width_m": 3.7,
+      "depth_m": 7.5,
+      "label_width_m": 3.7,
+      "label_depth_m": 7.5,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Covered Entertaining Deck",
+      "x_min_m": 7.4,
+      "y_min_m": 4.4,
+      "width_m": 6.3,
+      "depth_m": 3.9,
+      "label_width_m": 6.3,
+      "label_depth_m": 3.9,
+      "is_exterior": true,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Linen",
+      "x_min_m": 3.3,
+      "y_min_m": 11.0,
+      "width_m": 0.8,
+      "depth_m": 1.0,
+      "label_width_m": null,
+      "label_depth_m": null,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Kitchen",
+      "x_min_m": 0.0,
+      "y_min_m": 12.8,
+      "width_m": 3.9,
+      "depth_m": 3.0,
+      "label_width_m": 3.9,
+      "label_depth_m": 3.0,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Dining",
+      "x_min_m": 3.9,
+      "y_min_m": 12.8,
+      "width_m": 4.0,
+      "depth_m": 3.4,
+      "label_width_m": 4.0,
+      "label_depth_m": 3.4,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "L'DRY",
+      "x_min_m": 0.0,
+      "y_min_m": 15.8,
+      "width_m": 2.5,
+      "depth_m": 1.5,
+      "label_width_m": null,
+      "label_depth_m": null,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "ENS",
+      "x_min_m": 0.0,
+      "y_min_m": 17.3,
+      "width_m": 2.5,
+      "depth_m": 1.8,
+      "label_width_m": null,
+      "label_depth_m": null,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "WIR",
+      "x_min_m": 0.0,
+      "y_min_m": 19.1,
+      "width_m": 2.5,
+      "depth_m": 2.0,
+      "label_width_m": null,
+      "label_depth_m": null,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Master Bed",
+      "x_min_m": 2.5,
+      "y_min_m": 17.2,
+      "width_m": 4.8,
+      "depth_m": 3.9,
+      "label_width_m": 4.8,
+      "label_depth_m": 3.9,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Deck North",
+      "x_min_m": 7.3,
+      "y_min_m": 17.2,
+      "width_m": 1.2,
+      "depth_m": 3.9,
+      "label_width_m": null,
+      "label_depth_m": null,
+      "is_exterior": true,
+      "is_separate_structure": false
+    },
+    {
+      "name": "Carport",
+      "x_min_m": 15.0,
+      "y_min_m": 0.0,
+      "width_m": 5.4,
+      "depth_m": 2.8,
+      "label_width_m": 5.4,
+      "label_depth_m": 2.8,
+      "is_exterior": true,
+      "is_separate_structure": true
+    }
+  ]
+}

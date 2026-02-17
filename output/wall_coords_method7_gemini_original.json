@@ -1,0 +1,194 @@
+{
+  "method": "gemini_vision_original",
+  "walls": [
+    {
+      "id": "ext_wall_left",
+      "x1": 0.0,
+      "y1": 0.0,
+      "x2": 0.0,
+      "y2": 20.7,
+      "wall_type": "external",
+      "thickness_m": 0.2
+    },
+    {
+      "id": "ext_wall_top",
+      "x1": 0.0,
+      "y1": 20.7,
+      "x2": 8.0,
+      "y2": 20.7,
+      "wall_type": "external",
+      "thickness_m": 0.2
+    },
+    {
+      "id": "ext_wall_right",
+      "x1": 8.0,
+      "y1": 20.7,
+      "x2": 8.0,
+      "y2": 5.0,
+      "wall_type": "external",
+      "thickness_m": 0.2
+    },
+    {
+      "id": "ext_wall_entry_bottom",
+      "x1": 8.0,
+      "y1": 5.0,
+      "x2": 4.4,
+      "y2": 5.0,
+      "wall_type": "external",
+      "thickness_m": 0.2
+    },
+    {
+      "id": "ext_wall_bed2_right",
+      "x1": 4.4,
+      "y1": 5.0,
+      "x2": 4.4,
+      "y2": 0.0,
+      "wall_type": "external",
+      "thickness_m": 0.2
+    },
+    {
+      "id": "ext_wall_bed2_bottom",
+      "x1": 4.4,
+      "y1": 0.0,
+      "x2": 0.0,
+      "y2": 0.0,
+      "wall_type": "external",
+      "thickness_m": 0.2
+    },
+    {
+      "id": "int_wall_bed2_top",
+      "x1": 0.0,
+      "y1": 5.0,
+      "x2": 4.4,
+      "y2": 5.0,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_entry_top",
+      "x1": 4.4,
+      "y1": 5.9,
+      "x2": 8.0,
+      "y2": 5.9,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_entry_left",
+      "x1": 4.4,
+      "y1": 5.0,
+      "x2": 4.4,
+      "y2": 5.9,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_bed3_top",
+      "x1": 0.0,
+      "y1": 8.3,
+      "x2": 3.4,
+      "y2": 8.3,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_bed3_right",
+      "x1": 3.4,
+      "y1": 5.0,
+      "x2": 3.4,
+      "y2": 8.3,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_bath_top",
+      "x1": 0.0,
+      "y1": 10.5,
+      "x2": 3.3,
+      "y2": 10.5,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_bath_right",
+      "x1": 3.3,
+      "y1": 8.3,
+      "x2": 3.3,
+      "y2": 10.5,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_bed4_top",
+      "x1": 0.0,
+      "y1": 13.8,
+      "x2": 3.9,
+      "y2": 13.8,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_bed4_right",
+      "x1": 3.3,
+      "y1": 10.5,
+      "x2": 3.3,
+      "y2": 13.8,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_living_top",
+      "x1": 4.3,
+      "y1": 13.4,
+      "x2": 8.0,
+      "y2": 13.4,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_living_left",
+      "x1": 4.3,
+      "y1": 5.9,
+      "x2": 4.3,
+      "y2": 13.4,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_kitchen_right",
+      "x1": 3.9,
+      "y1": 13.8,
+      "x2": 3.9,
+      "y2": 16.8,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_kitchen_dining_top",
+      "x1": 0.0,
+      "y1": 16.8,
+      "x2": 8.0,
+      "y2": 16.8,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_laundry_top",
+      "x1": 0.0,
+      "y1": 18.7,
+      "x2": 3.2,
+      "y2": 18.7,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    },
+    {
+      "id": "int_wall_master_ens_divider",
+      "x1": 3.2,
+      "y1": 16.8,
+      "x2": 3.2,
+      "y2": 20.7,
+      "wall_type": "internal",
+      "thickness_m": 0.1
+    }
+  ]
+}

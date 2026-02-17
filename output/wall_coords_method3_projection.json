@@ -1,0 +1,275 @@
+{
+  "method": "edge_projection_original",
+  "vertical_walls": [
+    {
+      "x": -0.95,
+      "strength": 207
+    },
+    {
+      "x": -0.41,
+      "strength": 108
+    },
+    {
+      "x": -0.09,
+      "strength": 371
+    },
+    {
+      "x": 0.7,
+      "strength": 219
+    },
+    {
+      "x": 0.97,
+      "strength": 189
+    },
+    {
+      "x": 1.23,
+      "strength": 173
+    },
+    {
+      "x": 1.57,
+      "strength": 184
+    },
+    {
+      "x": 1.96,
+      "strength": 216
+    },
+    {
+      "x": 2.4,
+      "strength": 133
+    },
+    {
+      "x": 3.45,
+      "strength": 184
+    },
+    {
+      "x": 4.37,
+      "strength": 182
+    },
+    {
+      "x": 4.87,
+      "strength": 130
+    },
+    {
+      "x": 5.27,
+      "strength": 138
+    },
+    {
+      "x": 5.86,
+      "strength": 105
+    },
+    {
+      "x": 6.34,
+      "strength": 191
+    },
+    {
+      "x": 6.72,
+      "strength": 120
+    },
+    {
+      "x": 6.97,
+      "strength": 153
+    },
+    {
+      "x": 7.44,
+      "strength": 236
+    },
+    {
+      "x": 7.82,
+      "strength": 221
+    },
+    {
+      "x": 8.3,
+      "strength": 333
+    },
+    {
+      "x": 8.67,
+      "strength": 268
+    },
+    {
+      "x": 9.27,
+      "strength": 232
+    },
+    {
+      "x": 9.63,
+      "strength": 320
+    },
+    {
+      "x": 9.89,
+      "strength": 163
+    },
+    {
+      "x": 10.37,
+      "strength": 173
+    },
+    {
+      "x": 10.74,
+      "strength": 175
+    },
+    {
+      "x": 11.12,
+      "strength": 116
+    },
+    {
+      "x": 11.6,
+      "strength": 217
+    },
+    {
+      "x": 12.07,
+      "strength": 208
+    },
+    {
+      "x": 14.42,
+      "strength": 175
+    },
+    {
+      "x": 15.17,
+      "strength": 153
+    },
+    {
+      "x": 16.41,
+      "strength": 147
+    },
+    {
+      "x": 17.13,
+      "strength": 152
+    }
+  ],
+  "horizontal_walls": [
+    {
+      "y": 22.58,
+      "strength": 205
+    },
+    {
+      "y": 21.98,
+      "strength": 195
+    },
+    {
+      "y": 21.41,
+      "strength": 175
+    },
+    {
+      "y": 20.98,
+      "strength": 175
+    },
+    {
+      "y": 20.32,
+      "strength": 97
+    },
+    {
+      "y": 19.44,
+      "strength": 89
+    },
+    {
+      "y": 18.87,
+      "strength": 95
+    },
+    {
+      "y": 18.55,
+      "strength": 140
+    },
+    {
+      "y": 17.9,
+      "strength": 99
+    },
+    {
+      "y": 16.78,
+      "strength": 90
+    },
+    {
+      "y": 15.19,
+      "strength": 92
+    },
+    {
+      "y": 14.61,
+      "strength": 163
+    },
+    {
+      "y": 14.13,
+      "strength": 92
+    },
+    {
+      "y": 13.54,
+      "strength": 106
+    },
+    {
+      "y": 12.84,
+      "strength": 132
+    },
+    {
+      "y": 12.36,
+      "strength": 151
+    },
+    {
+      "y": 11.63,
+      "strength": 150
+    },
+    {
+      "y": 11.02,
+      "strength": 151
+    },
+    {
+      "y": 10.17,
+      "strength": 112
+    },
+    {
+      "y": 9.53,
+      "strength": 185
+    },
+    {
+      "y": 9.25,
+      "strength": 179
+    },
+    {
+      "y": 8.78,
+      "strength": 214
+    },
+    {
+      "y": 8.3,
+      "strength": 173
+    },
+    {
+      "y": 7.81,
+      "strength": 164
+    },
+    {
+      "y": 6.28,
+      "strength": 168
+    },
+    {
+      "y": 5.99,
+      "strength": 125
+    },
+    {
+      "y": 5.64,
+      "strength": 107
+    },
+    {
+      "y": 4.28,
+      "strength": 118
+    },
+    {
+      "y": 3.98,
+      "strength": 108
+    },
+    {
+      "y": 3.34,
+      "strength": 103
+    },
+    {
+      "y": 0.04,
+      "strength": 83
+    },
+    {
+      "y": -0.28,
+      "strength": 100
+    },
+    {
+      "y": -0.67,
+      "strength": 169
+    },
+    {
+      "y": -1.06,
+      "strength": 81
+    }
+  ]
+}

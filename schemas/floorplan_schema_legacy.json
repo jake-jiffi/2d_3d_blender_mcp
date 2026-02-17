@@ -1,0 +1,149 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FloorplanExtraction",
+  "type": "object",
+  "required": ["metadata", "rooms"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": [
+        "total_floor_area_m2",
+        "pixels_per_metre",
+        "image_origin_x_px",
+        "image_origin_y_px"
+      ],
+      "properties": {
+        "source_image": { "type": "string" },
+        "scale_reference_m": {
+          "type": "number",
+          "description": "Metre value the scale bar represents"
+        },
+        "total_floor_area_m2": {
+          "type": "number",
+          "description": "Total floor area in square metres (from label or estimated)"
+        },
+        "pixels_per_metre": {
+          "type": "number",
+          "description": "Pixel-to-metre ratio measured from the scale bar"
+        },
+        "image_origin_x_px": {
+          "type": "number",
+          "description": "X pixel coordinate in the image where world origin (0,0) is located"
+        },
+        "image_origin_y_px": {
+          "type": "number",
+          "description": "Y pixel coordinate in the image where world origin (0,0) is located (image Y increases downward)"
+        },
+        "image_width_px": {
+          "type": "number",
+          "description": "Image width in pixels"
+        },
+        "image_height_px": {
+          "type": "number",
+          "description": "Image height in pixels"
+        }
+      }
+    },
+    "rooms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "x_min_m", "y_min_m", "width_m", "depth_m"],
+        "properties": {
+          "name": { "type": "string" },
+          "x_min_m": {
+            "type": "number",
+            "description": "Left edge X in metres from floorplan origin (bottom-left of building)"
+          },
+          "y_min_m": {
+            "type": "number",
+            "description": "Bottom edge Y in metres from floorplan origin"
+          },
+          "width_m": {
+            "type": "number",
+            "description": "Room width along X-axis in metres"
+          },
+          "depth_m": {
+            "type": "number",
+            "description": "Room depth along Y-axis in metres"
+          },
+          "label_width_m": {
+            "type": ["number", "null"],
+            "description": "Width as labeled on floorplan (null if not labeled)"
+          },
+          "label_depth_m": {
+            "type": ["number", "null"],
+            "description": "Depth as labeled on floorplan (null if not labeled)"
+          },
+          "is_exterior": {
+            "type": "boolean",
+            "default": false,
+            "description": "True for outdoor spaces (decks, carport)"
+          },
+          "is_separate_structure": {
+            "type": "boolean",
+            "default": false,
+            "description": "True if physically detached from main building"
+          }
+        }
+      }
+    },
+    "doors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["room", "wall_side", "position_along_wall_m", "width_m"],
+        "properties": {
+          "room": {
+            "type": "string",
+            "description": "Name of the room this door belongs to"
+          },
+          "wall_side": {
+            "type": "string",
+            "enum": ["bottom", "top", "left", "right"],
+            "description": "Which wall of the room the door is on"
+          },
+          "position_along_wall_m": {
+            "type": "number",
+            "description": "Distance from the start of the wall to the door center (start = left for horizontal walls, bottom for vertical walls)"
+          },
+          "width_m": {
+            "type": "number",
+            "description": "Door width in metres (standard single ~0.82, double ~1.6)"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["single", "double", "sliding", "bifold"],
+            "description": "Door type based on the symbol shown"
+          }
+        }
+      }
+    },
+    "windows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["room", "wall_side", "position_along_wall_m", "width_m"],
+        "properties": {
+          "room": {
+            "type": "string",
+            "description": "Name of the room this window belongs to"
+          },
+          "wall_side": {
+            "type": "string",
+            "enum": ["bottom", "top", "left", "right"],
+            "description": "Which wall of the room the window is on"
+          },
+          "position_along_wall_m": {
+            "type": "number",
+            "description": "Distance from the start of the wall to the window center"
+          },
+          "width_m": {
+            "type": "number",
+            "description": "Window width in metres"
+          }
+        }
+      }
+    }
+  }
+}

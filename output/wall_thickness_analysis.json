@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "area": 132,
+      "orientation": "vertical",
+      "bbox": [
+        43,
+        1,
+        48,
+        22
+      ],
+      "bbox_world": [
+        6.5008675,
+        33.63185,
+        6.666705,
+        34.3283675
+      ],
+      "length_px": 

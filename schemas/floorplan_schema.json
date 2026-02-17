@@ -1,0 +1,136 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FloorplanExtraction",
+  "description": "Wall-direct format: walls as explicit segments with openings embedded",
+  "type": "object",
+  "required": ["metadata", "walls", "rooms"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["total_floor_area_m2", "pixels_per_metre"],
+      "properties": {
+        "source_image": { "type": "string" },
+        "scale_reference_m": {
+          "type": "number",
+          "description": "Metre value the scale bar represents"
+        },
+        "total_floor_area_m2": {
+          "type": "number",
+          "description": "Total floor area in square metres"
+        },
+        "pixels_per_metre": {
+          "type": "number",
+          "description": "Pixel-to-metre ratio measured from the scale bar"
+        },
+        "scale_confidence": {
+          "type": "string",
+          "enum": ["high", "medium", "low"]
+        },
+        "building_width_m": { "type": "number" },
+        "building_depth_m": { "type": "number" },
+        "image_width_px": { "type": "number" },
+        "image_height_px": { "type": "number" }
+      }
+    },
+    "building_perimeter": {
+      "type": "array",
+      "description": "Polygon vertices [x, y] in metres defining the building outline",
+      "items": {
+        "type": "array",
+        "items": { "type": "number" },
+        "minItems": 2,
+        "maxItems": 2
+      }
+    },
+    "walls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "x1", "y1", "x2", "y2", "wall_type", "thickness_m"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique wall identifier"
+          },
+          "x1": { "type": "number", "description": "Start X in metres" },
+          "y1": { "type": "number", "description": "Start Y in metres" },
+          "x2": { "type": "number", "description": "End X in metres" },
+          "y2": { "type": "number", "description": "End Y in metres" },
+          "wall_type": {
+            "type": "string",
+            "enum": ["external", "internal"],
+            "description": "Whether wall is on building perimeter or between rooms"
+          },
+          "thickness_m": {
+            "type": "number",
+            "description": "Wall thickness in metres",
+            "exclusiveMinimum": 0
+          },
+          "rooms_left": {
+            "type": ["string", "null"],
+            "description": "Room on the left side of the wall (null if exterior)"
+          },
+          "rooms_right": {
+            "type": ["string", "null"],
+            "description": "Room on the right side of the wall (null if exterior)"
+          },
+          "openings": {
+            "type": "array",
+            "description": "Doors and windows in this wall segment",
+            "items": {
+              "type": "object",
+              "required": ["type", "position_along_wall_m", "width_m"],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": ["single", "double", "sliding", "bifold", "window"],
+                  "description": "Opening type"
+                },
+                "position_along_wall_m": {
+                  "type": "number",
+                  "description": "Distance from wall start to opening center"
+                },
+                "width_m": {
+                  "type": "number",
+                  "description": "Opening width in metres"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "rooms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "center_x_m", "center_y_m"],
+        "properties": {
+          "name": { "type": "string" },
+          "center_x_m": {
+            "type": "number",
+            "description": "Room centroid X in metres"
+          },
+          "center_y_m": {
+            "type": "number",
+            "description": "Room centroid Y in metres"
+          },
+          "label_dimensions": {
+            "type": ["string", "null"],
+            "description": "Dimension text as shown on the floorplan"
+          },
+          "is_exterior": {
+            "type": "boolean",
+            "default": false,
+            "description": "True for outdoor spaces (decks, patios)"
+          },
+          "is_separate_structure": {
+            "type": "boolean",
+            "default": false,
+            "description": "True if physically detached from main building"
+          }
+        }
+      }
+    }
+  }
+}

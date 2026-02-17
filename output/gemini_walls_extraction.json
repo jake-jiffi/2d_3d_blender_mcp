@@ -1,0 +1,672 @@
+{
+  "metadata": {
+    "source_image": "cropped.jpg",
+    "scale_reference_m": 5.0,
+    "pixels_per_metre": 69.0,
+    "scale_confidence": "high",
+    "total_floor_area_m2": 207.0,
+    "building_width_m": 12.9,
+    "building_depth_m": 21.4,
+    "image_origin_x_px": 505,
+    "image_origin_y_px": 2240,
+    "image_width_px": 1800,
+    "image_height_px": 2400
+  },
+  "building_perimeter": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      13.6
+    ],
+    [
+      1.0,
+      13.6
+    ],
+    [
+      1.0,
+      17.5
+    ],
+    [
+      -1.0,
+      17.5
+    ],
+    [
+      -1.0,
+      21.4
+    ],
+    [
+      8.4,
+      21.4
+    ],
+    [
+      8.4,
+      13.6
+    ],
+    [
+      11.9,
+      13.6
+    ],
+    [
+      11.9,
+      9.9
+    ],
+    [
+      8.4,
+      9.9
+    ],
+    [
+      8.4,
+      4.4
+    ],
+    [
+      5.0,
+      4.4
+    ],
+    [
+      5.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "walls": [
+    {
+      "id": "wall_001",
+      "x1": 0.0,
+      "y1": 0.0,
+      "x2": 5.0,
+      "y2": 0.0,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "BED 2",
+      "rooms_right": "DECK",
+      "openings": [
+        {
+          "type": "sliding",
+          "position_along_wall_m": 2.5,
+          "width_m": 2.4
+        }
+      ]
+    },
+    {
+      "id": "wall_002",
+      "x1": 0.0,
+      "y1": 0.0,
+      "x2": 0.0,
+      "y2": 4.4,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "BED 2",
+      "openings": [
+        {
+          "type": "window",
+          "position_along_wall_m": 2.2,
+          "width_m": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_003",
+      "x1": 0.0,
+      "y1": 4.4,
+      "x2": 0.0,
+      "y2": 7.7,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "BED 3",
+      "openings": [
+        {
+          "type": "window",
+          "position_along_wall_m": 1.65,
+          "width_m": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_004",
+      "x1": 0.0,
+      "y1": 7.7,
+      "x2": 0.0,
+      "y2": 10.3,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "BATH",
+      "openings": [
+        {
+          "type": "window",
+          "position_along_wall_m": 1.3,
+          "width_m": 1.2
+        }
+      ]
+    },
+    {
+      "id": "wall_005",
+      "x1": 0.0,
+      "y1": 10.3,
+      "x2": 0.0,
+      "y2": 13.6,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "BED 4",
+      "openings": [
+        {
+          "type": "window",
+          "position_along_wall_m": 1.65,
+          "width_m": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_006",
+      "x1": 0.0,
+      "y1": 13.6,
+      "x2": 1.0,
+      "y2": 13.6,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "KITCHEN",
+      "openings": []
+    },
+    {
+      "id": "wall_007",
+      "x1": 1.0,
+      "y1": 13.6,
+      "x2": 1.0,
+      "y2": 17.5,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "KITCHEN",
+      "openings": [
+        {
+          "type": "window",
+          "position_along_wall_m": 1.95,
+          "width_m": 1.5
+        }
+      ]
+    },
+    {
+      "id": "wall_008",
+      "x1": 1.0,
+      "y1": 17.5,
+      "x2": -1.0,
+      "y2": 17.5,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "L'DRY",
+      "openings": [
+        {
+          "type": "single",
+          "position_along_wall_m": 1.5,
+          "width_m": 0.82
+        }
+      ]
+    },
+    {
+      "id": "wall_009",
+      "x1": -1.0,
+      "y1": 17.5,
+      "x2": -1.0,
+      "y2": 19.5,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "L'DRY",
+      "openings": []
+    },
+    {
+      "id": "wall_010",
+      "x1": -1.0,
+      "y1": 19.5,
+      "x2": -1.0,
+      "y2": 21.4,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "ENS",
+      "openings": [
+        {
+          "type": "window",
+          "position_along_wall_m": 0.95,
+          "width_m": 0.9
+        }
+      ]
+    },
+    {
+      "id": "wall_011",
+      "x1": -1.0,
+      "y1": 21.4,
+      "x2": 8.4,
+      "y2": 21.4,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "MASTER BED",
+      "openings": [
+        {
+          "type": "window",
+          "position_along_wall_m": 2.5,
+          "width_m": 1.0
+        }
+      ]
+    },
+    {
+      "id": "wall_012",
+      "x1": 8.4,
+      "y1": 21.4,
+      "x2": 8.4,
+      "y2": 17.5,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "MASTER BED",
+      "rooms_right": "DECK",
+      "openings": [
+        {
+          "type": "sliding",
+          "position_along_wall_m": 1.95,
+          "width_m": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_013",
+      "x1": 8.4,
+      "y1": 17.5,
+      "x2": 8.4,
+      "y2": 13.6,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "DINING",
+      "rooms_right": "DECK",
+      "openings": [
+        {
+          "type": "window",
+          "position_along_wall_m": 1.95,
+          "width_m": 1.8
+        }
+      ]
+    },
+    {
+      "id": "wall_014",
+      "x1": 8.4,
+      "y1": 13.6,
+      "x2": 11.9,
+      "y2": 13.6,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "outside",
+      "rooms_right": "LIVING",
+      "openings": []
+    },
+    {
+      "id": "wall_015",
+      "x1": 11.9,
+      "y1": 13.6,
+      "x2": 11.9,
+      "y2": 9.9,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "LIVING",
+      "rooms_right": "COVERED ENTERTAINING DECK",
+      "openings": [
+        {
+          "type": "sliding",
+          "position_along_wall_m": 1.85,
+          "width_m": 2.8
+        }
+      ]
+    },
+    {
+      "id": "wall_016",
+      "x1": 11.9,
+      "y1": 9.9,
+      "x2": 8.4,
+      "y2": 9.9,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "LIVING",
+      "rooms_right": "outside",
+      "openings": []
+    },
+    {
+      "id": "wall_017",
+      "x1": 8.4,
+      "y1": 9.9,
+      "x2": 8.4,
+      "y2": 4.4,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "ENTRY",
+      "rooms_right": "outside",
+      "openings": [
+        {
+          "type": "single",
+          "position_along_wall_m": 4.5,
+          "width_m": 0.82
+        }
+      ]
+    },
+    {
+      "id": "wall_018",
+      "x1": 8.4,
+      "y1": 4.4,
+      "x2": 5.0,
+      "y2": 4.4,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "ENTRY",
+      "rooms_right": "outside",
+      "openings": []
+    },
+    {
+      "id": "wall_019",
+      "x1": 5.0,
+      "y1": 4.4,
+      "x2": 5.0,
+      "y2": 0.0,
+      "wall_type": "external",
+      "thickness_m": 0.2,
+      "rooms_left": "BED 2",
+      "rooms_right": "outside",
+      "openings": []
+    },
+    {
+      "id": "wall_020",
+      "x1": 0.0,
+      "y1": 4.4,
+      "x2": 3.4,
+      "y2": 4.4,
+      "wall_type": "internal",
+      "thickness_m": 0.1,
+      "rooms_left": "BED 2",
+      "rooms_right": "BED 3",
+      "openings": []
+    },
+    {
+      "id": "wall_021",
+      "x1": 0.0,
+      "y1": 7.7,
+      "x2": 3.4,
+      "y2": 7.7,
+      "wall_type": "internal",
+      "thickness_m": 0.1,
+      "rooms_left": "BED 3",
+      "rooms_right": "BATH",
+      "openings": []
+    },
+    {
+      "id": "wall_022",
+      "x1": 0.0,
+      "y1": 10.3,
+      "x2": 3.4,
+      "y2": 10.3,
+      "wall_type": "internal",
+      "thickness_m": 0.1,
+      "rooms_left": "BATH",
+      "rooms_right": "BED 4",
+      "openings": []
+    },
+    {
+      "id": "wall_023",
+      "x1": 0.0,
+      "y1": 13.6,
+      "x2": 4.4,
+      "y2": 13.6,
+      "wall_type": "internal",
+      "thickness_m": 0.15,
+      "rooms_left": "BED 4",
+      "rooms_right": "KITCHEN",
+      "openings": []
+    },
+    {
+      "id": "wall_024",
+      "x1": 3.4,
+      "y1": 4.4,
+      "x2": 3.4,
+      "y2": 13.6,
+      "wall_type": "internal",
+      "thickness_m": 0.1,
+      "rooms_left": "BED 3",
+      "rooms_right": "HALL",
+      "openings": [
+        {
+          "type": "single",
+          "position_along_wall_m": 1.0,
+          "width_m": 0.82
+        },
+        {
+          "type": "single",
+          "position_along_wall_m": 3.0,
+          "width_m": 0.82
+        },
+        {
+          "type": "single",
+          "position_along_wall_m": 6.0,
+          "width_m": 0.82
+        },
+        {
+          "type": "single",
+          "position_along_wall_m": 8.0,
+          "width_m": 0.82
+        }
+      ]
+    },
+    {
+      "id": "wall_025",
+      "x1": 4.4,
+      "y1": 4.4,
+      "x2": 4.4,
+      "y2": 9.9,
+      "wall_type": "internal",
+      "thickness_m": 0.1,
+      "rooms_left": "HALL",
+      "rooms_right": "ENTRY",
+      "openings": []
+    },
+    {
+      "id": "wall_026",
+      "x1": 4.4,
+      "y1": 13.6,
+      "x2": 4.4,
+      "y2": 17.5,
+      "wall_type": "internal",
+      "thickness_m": 0.1,
+      "rooms_left": "KITCHEN",
+      "rooms_right": "DINING",
+      "openings": [
+        {
+          "type": "single",
+          "position_along_wall_m": 2.0,
+          "width_m": 3.9
+        }
+      ]
+    },
+    {
+      "id": "wall_027",
+      "x1": 3.6,
+      "y1": 17.5,
+      "x2": 8.4,
+      "y2": 17.5,
+      "wall_type": "internal",
+      "thickness_m": 0.1,
+      "rooms_left": "MASTER BED",
+      "rooms_right": "DINING",
+      "openings": [
+        {
+          "type": "single",
+          "position_along_wall_m": 0.5,
+          "width_m": 0.82
+        }
+      ]
+    },
+    {
+      "id": "wall_028",
+      "x1": 3.6,
+      "y1": 17.5,
+      "x2": 3.6,
+      "y2": 21.4,
+      "wall_type": "internal",
+      "thickness_m": 0.1,
+      "rooms_left": "WIR",
+      "rooms_right": "MASTER BED",
+      "openings": [
+        {
+          "type": "single",
+          "position_along_wall_m": 3.0,
+          "width_m": 0.82
+        }
+      ]
+    },
+    {
+      "id": "wall_029",
+      "x1": -1.0,
+      "y1": 19.5,
+      "x2": 3.6,
+      "y2": 19.5,
+      "wall_type": "internal",
+      "thickness_m": 0.1,
+      "rooms_left": "ENS",
+      "rooms_right": "WIR",
+      "openings": [
+        {
+          "type": "single",
+          "position_along_wall_m": 4.0,
+          "width_m": 0.82
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "name": "BED 2",
+      "label_dimensions": "5.0m x 4.4m",
+      "center_x_m": 2.5,
+      "center_y_m": 2.2,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "BED 3",
+      "label_dimensions": "3.4m x 3.3m",
+      "center_x_m": 1.7,
+      "center_y_m": 6.0,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "BATH",
+      "label_dimensions": null,
+      "center_x_m": 1.7,
+      "center_y_m": 9.0,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "BED 4",
+      "label_dimensions": "3.3m x 3.3m",
+      "center_x_m": 1.7,
+      "center_y_m": 12.0,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "KITCHEN",
+      "label_dimensions": "3.9m x 3.0m",
+      "center_x_m": 2.7,
+      "center_y_m": 15.5,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "DINING",
+      "label_dimensions": "4.0m x 3.4m",
+      "center_x_m": 6.4,
+      "center_y_m": 15.5,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "LIVING",
+      "label_dimensions": "7.5m x 3.7m",
+      "center_x_m": 8.1,
+      "center_y_m": 11.7,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "ENTRY",
+      "label_dimensions": null,
+      "center_x_m": 6.4,
+      "center_y_m": 7.0,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "L'DRY",
+      "label_dimensions": null,
+      "center_x_m": 0.0,
+      "center_y_m": 18.5,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "MASTER BED",
+      "label_dimensions": "4.8m x 3.9m",
+      "center_x_m": 6.0,
+      "center_y_m": 19.5,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "ENS",
+      "label_dimensions": null,
+      "center_x_m": 1.3,
+      "center_y_m": 20.5,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "WIR",
+      "label_dimensions": null,
+      "center_x_m": 2.5,
+      "center_y_m": 20.5,
+      "is_exterior": false,
+      "is_separate_structure": false
+    },
+    {
+      "name": "COVERED ENTERTAINING DECK",
+      "label_dimensions": "6.3m x 3.9m",
+      "center_x_m": 15.0,
+      "center_y_m": 11.7,
+      "is_exterior": true,
+      "is_separate_structure": false
+    },
+    {
+      "name": "CARPORT",
+      "label_dimensions": "5.4m x 2.8m",
+      "center_x_m": 20.0,
+      "center_y_m": 12.0,
+      "is_exterior": true,
+      "is_separate_structure": true
+    },
+    {
+      "name": "DECK",
+      "label_dimensions": null,
+      "center_x_m": 4.0,
+      "center_y_m": -2.0,
+      "is_exterior": true,
+      "is_separate_structure": false
+    }
+  ]
+}

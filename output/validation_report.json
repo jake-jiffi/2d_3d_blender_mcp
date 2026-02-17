@@ -1,0 +1,46 @@
+{
+  "started_at": 1770725194.027862,
+  "iterations": [
+    {
+      "iteration": 1,
+      "issues": [
+        {
+          "type": "overlay_mirror",
+          "description": "Floorplan overlay text appears mirrored horizontally \u2014 UV mapping cosmetic issue, not wall geometry",
+          "location": {
+            "component": "FloorplanOverlay"
+          },
+          "severity": "info"
+        }
+      ],
+      "corrections_made": [],
+      "timestamp": 1770725194.027862
+    }
+  ],
+  "final_status": "passed",
+  "completed_at": 1770725194.027864,
+  "summary": {
+    "total_walls": 27,
+    "external_walls": 17,
+    "internal_walls": 10,
+    "iterations_used": 1,
+    "critical_issues": 0,
+    "warnings": 0,
+    "info_issues": 1,
+    "rooms_validated": [
+      "BED 2",
+      "KITCHEN/DINING",
+      "MASTER BED"
+    ],
+    "checks_passed": [
+      "wall_completeness",
+      "perimeter_enclosure",
+      "bay_window_geometry",
+      "entry_notch_geometry",
+      "internal_divisions",
+      "scale_proportions",
+      "corner_alignment"
+    ],
+    "final_render": "output/final_topdown_validated.png"
+  }
+}

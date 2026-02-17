@@ -1,0 +1,35 @@
+# Environment and secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Claude Code local config
+.claude/settings.local.json
+.claude/agent-outputs/
+.claude/archive/
+.claude/errors/
+.claude/evidence/
+.claude/plans/
+.claude/tmp/
+.claude/traces/
+.claude/execute-state.json.lock
+.claude/.gitkeep
+
+# Testing samples (bring your own floorplan images)
+testing_samples/
+
+# Generated output artifacts (reproduce via pipeline)
+output/*.png
+output/*.py
+
+# Internal working docs
+docs/summaries/
+docs/archive/
+templates/

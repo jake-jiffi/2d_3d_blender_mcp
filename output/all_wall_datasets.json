@@ -1,0 +1,2103 @@
+{
+  "method_A_current": {
+    "description": "Current production data (corrected_walls.json)",
+    "walls": [
+      {
+        "name": "wall_ext_left_bed2",
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 5.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bed3",
+        "x1": 0.0,
+        "y1": 5.0,
+        "x2": 0.0,
+        "y2": 8.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bath",
+        "x1": 0.0,
+        "y1": 8.3,
+        "x2": 0.0,
+        "y2": 10.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bed4",
+        "x1": 0.0,
+        "y1": 10.5,
+        "x2": 0.0,
+        "y2": 13.8,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_kitchen_bay",
+        "x1": 0.0,
+        "y1": 13.8,
+        "x2": 0.0,
+        "y2": 15.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bay_out",
+        "x1": 0.0,
+        "y1": 15.0,
+        "x2": -0.6,
+        "y2": 15.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bay_flat",
+        "x1": -0.6,
+        "y1": 15.4,
+        "x2": -0.6,
+        "y2": 16.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bay_in",
+        "x1": -0.6,
+        "y1": 16.4,
+        "x2": 0.0,
+        "y2": 16.8,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_ldry",
+        "x1": 0.0,
+        "y1": 16.8,
+        "x2": 0.0,
+        "y2": 18.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_ens",
+        "x1": 0.0,
+        "y1": 18.6,
+        "x2": 0.0,
+        "y2": 22.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_top",
+        "x1": 0.0,
+        "y1": 22.5,
+        "x2": 7.1,
+        "y2": 22.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_master",
+        "x1": 7.1,
+        "y1": 22.5,
+        "x2": 7.1,
+        "y2": 18.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_dining",
+        "x1": 7.1,
+        "y1": 18.6,
+        "x2": 7.1,
+        "y2": 15.2,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_living",
+        "x1": 7.1,
+        "y1": 15.2,
+        "x2": 7.1,
+        "y2": 7.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_notch",
+        "x1": 7.1,
+        "y1": 7.5,
+        "x2": 4.4,
+        "y2": 7.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bed2_right_upper",
+        "x1": 4.4,
+        "y1": 7.5,
+        "x2": 4.4,
+        "y2": 5.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_top",
+        "x1": 4.4,
+        "y1": 5.6,
+        "x2": 6.2,
+        "y2": 5.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_right",
+        "x1": 6.2,
+        "y1": 5.6,
+        "x2": 6.2,
+        "y2": 3.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_bottom",
+        "x1": 6.2,
+        "y1": 3.3,
+        "x2": 4.4,
+        "y2": 3.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bed2_right_lower",
+        "x1": 4.4,
+        "y1": 3.3,
+        "x2": 4.4,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bottom",
+        "x1": 4.4,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_int_bed2_top",
+        "x1": 0.0,
+        "y1": 5.0,
+        "x2": 4.4,
+        "y2": 5.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed3_top",
+        "x1": 0.0,
+        "y1": 8.3,
+        "x2": 3.4,
+        "y2": 8.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bath_top",
+        "x1": 0.0,
+        "y1": 10.5,
+        "x2": 3.4,
+        "y2": 10.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed4_top",
+        "x1": 0.0,
+        "y1": 13.8,
+        "x2": 3.4,
+        "y2": 13.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_kitchen_top",
+        "x1": 0.0,
+        "y1": 16.8,
+        "x2": 3.9,
+        "y2": 16.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ldry_top",
+        "x1": 0.0,
+        "y1": 18.6,
+        "x2": 3.0,
+        "y2": 18.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_master_bottom",
+        "x1": 3.0,
+        "y1": 18.6,
+        "x2": 7.1,
+        "y2": 18.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ens_wir_div",
+        "x1": 2.4,
+        "y1": 18.6,
+        "x2": 2.4,
+        "y2": 22.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_spine_beds",
+        "x1": 3.4,
+        "y1": 5.0,
+        "x2": 3.4,
+        "y2": 13.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_living_dining_div",
+        "x1": 3.4,
+        "y1": 15.2,
+        "x2": 7.1,
+        "y2": 15.2,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      }
+    ]
+  },
+  "method_B_gemini_red4k": {
+    "description": "Gemini Pro on red 4K image",
+    "walls": [
+      {
+        "name": "wall_ext_left_bed2",
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 5.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bed3",
+        "x1": 0.0,
+        "y1": 5.0,
+        "x2": 0.0,
+        "y2": 8.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bath_lower",
+        "x1": 0.0,
+        "y1": 8.3,
+        "x2": 0.0,
+        "y2": 8.8,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bath_bay_bottom",
+        "x1": 0.0,
+        "y1": 8.8,
+        "x2": -0.4,
+        "y2": 8.8,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bath_bay_vert",
+        "x1": -0.4,
+        "y1": 8.8,
+        "x2": -0.4,
+        "y2": 9.8,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bath_bay_top",
+        "x1": -0.4,
+        "y1": 9.8,
+        "x2": 0.0,
+        "y2": 9.8,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bath_upper",
+        "x1": 0.0,
+        "y1": 9.8,
+        "x2": 0.0,
+        "y2": 10.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bed4",
+        "x1": 0.0,
+        "y1": 10.3,
+        "x2": 0.0,
+        "y2": 13.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_kitchen",
+        "x1": 0.0,
+        "y1": 13.6,
+        "x2": 0.0,
+        "y2": 16.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_wet_areas",
+        "x1": 0.0,
+        "y1": 16.6,
+        "x2": 0.0,
+        "y2": 20.9,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_top_wet_areas",
+        "x1": 0.0,
+        "y1": 20.9,
+        "x2": 3.1,
+        "y2": 20.9,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_top_master",
+        "x1": 3.1,
+        "y1": 20.9,
+        "x2": 8.0,
+        "y2": 20.9,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_master",
+        "x1": 8.0,
+        "y1": 20.9,
+        "x2": 8.0,
+        "y2": 17.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_dining",
+        "x1": 8.0,
+        "y1": 17.0,
+        "x2": 8.0,
+        "y2": 13.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_living",
+        "x1": 8.0,
+        "y1": 13.6,
+        "x2": 8.0,
+        "y2": 6.1,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bottom_entry",
+        "x1": 8.0,
+        "y1": 6.1,
+        "x2": 4.3,
+        "y2": 6.1,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_hall_lower",
+        "x1": 4.3,
+        "y1": 6.1,
+        "x2": 4.3,
+        "y2": 5.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_bed2",
+        "x1": 4.3,
+        "y1": 5.0,
+        "x2": 4.3,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bottom_bed2",
+        "x1": 4.3,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_int_bed2_top",
+        "x1": 0.0,
+        "y1": 5.0,
+        "x2": 4.3,
+        "y2": 5.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed3_top",
+        "x1": 0.0,
+        "y1": 8.3,
+        "x2": 3.4,
+        "y2": 8.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bath_top",
+        "x1": 0.0,
+        "y1": 10.3,
+        "x2": 3.3,
+        "y2": 10.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed4_top",
+        "x1": 0.0,
+        "y1": 13.6,
+        "x2": 3.3,
+        "y2": 13.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_kitchen_top",
+        "x1": 0.0,
+        "y1": 16.6,
+        "x2": 3.9,
+        "y2": 16.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_dining_top",
+        "x1": 3.9,
+        "y1": 17.0,
+        "x2": 8.0,
+        "y2": 17.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_master_left",
+        "x1": 3.1,
+        "y1": 17.0,
+        "x2": 3.1,
+        "y2": 20.9,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_hall_left_bed3",
+        "x1": 3.4,
+        "y1": 5.0,
+        "x2": 3.4,
+        "y2": 10.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_hall_left_bed4",
+        "x1": 3.3,
+        "y1": 10.3,
+        "x2": 3.3,
+        "y2": 13.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_hall_right_living",
+        "x1": 4.3,
+        "y1": 6.1,
+        "x2": 4.3,
+        "y2": 13.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_kitchen_dining_div",
+        "x1": 3.9,
+        "y1": 13.6,
+        "x2": 3.9,
+        "y2": 16.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_laundry_div",
+        "x1": 0.0,
+        "y1": 18.0,
+        "x2": 3.1,
+        "y2": 18.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ens_div",
+        "x1": 0.0,
+        "y1": 19.4,
+        "x2": 3.1,
+        "y2": 19.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_linen_bottom",
+        "x1": 3.3,
+        "y1": 11.0,
+        "x2": 3.8,
+        "y2": 11.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_linen_right",
+        "x1": 3.8,
+        "y1": 11.0,
+        "x2": 3.8,
+        "y2": 12.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_linen_top",
+        "x1": 3.3,
+        "y1": 12.0,
+        "x2": 3.8,
+        "y2": 12.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      }
+    ]
+  },
+  "method_C_gemini_original": {
+    "description": "Gemini Pro on original floorplan",
+    "walls": [
+      {
+        "name": "ext_wall_left",
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 20.7,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "ext_wall_top",
+        "x1": 0.0,
+        "y1": 20.7,
+        "x2": 8.0,
+        "y2": 20.7,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "ext_wall_right",
+        "x1": 8.0,
+        "y1": 20.7,
+        "x2": 8.0,
+        "y2": 5.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "ext_wall_entry_bottom",
+        "x1": 8.0,
+        "y1": 5.0,
+        "x2": 4.4,
+        "y2": 5.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "ext_wall_bed2_right",
+        "x1": 4.4,
+        "y1": 5.0,
+        "x2": 4.4,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "ext_wall_bed2_bottom",
+        "x1": 4.4,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "int_wall_bed2_top",
+        "x1": 0.0,
+        "y1": 5.0,
+        "x2": 4.4,
+        "y2": 5.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_entry_top",
+        "x1": 4.4,
+        "y1": 5.9,
+        "x2": 8.0,
+        "y2": 5.9,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_entry_left",
+        "x1": 4.4,
+        "y1": 5.0,
+        "x2": 4.4,
+        "y2": 5.9,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_bed3_top",
+        "x1": 0.0,
+        "y1": 8.3,
+        "x2": 3.4,
+        "y2": 8.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_bed3_right",
+        "x1": 3.4,
+        "y1": 5.0,
+        "x2": 3.4,
+        "y2": 8.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_bath_top",
+        "x1": 0.0,
+        "y1": 10.5,
+        "x2": 3.3,
+        "y2": 10.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_bath_right",
+        "x1": 3.3,
+        "y1": 8.3,
+        "x2": 3.3,
+        "y2": 10.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_bed4_top",
+        "x1": 0.0,
+        "y1": 13.8,
+        "x2": 3.9,
+        "y2": 13.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_bed4_right",
+        "x1": 3.3,
+        "y1": 10.5,
+        "x2": 3.3,
+        "y2": 13.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_living_top",
+        "x1": 4.3,
+        "y1": 13.4,
+        "x2": 8.0,
+        "y2": 13.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_living_left",
+        "x1": 4.3,
+        "y1": 5.9,
+        "x2": 4.3,
+        "y2": 13.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_kitchen_right",
+        "x1": 3.9,
+        "y1": 13.8,
+        "x2": 3.9,
+        "y2": 16.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_kitchen_dining_top",
+        "x1": 0.0,
+        "y1": 16.8,
+        "x2": 8.0,
+        "y2": 16.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_laundry_top",
+        "x1": 0.0,
+        "y1": 18.7,
+        "x2": 3.2,
+        "y2": 18.7,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "int_wall_master_ens_divider",
+        "x1": 3.2,
+        "y1": 16.8,
+        "x2": 3.2,
+        "y2": 20.7,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      }
+    ]
+  },
+  "method_D_gemini_dims": {
+    "description": "Gemini Pro dimension-focused (no deck/carport)",
+    "walls": [
+      {
+        "name": "bed2_bottom",
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 5.0,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "bed2_left",
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 4.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "bed2_right",
+        "x1": 5.0,
+        "y1": 0.0,
+        "x2": 5.0,
+        "y2": 4.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "bed2_top_shared",
+        "x1": 0.0,
+        "y1": 4.4,
+        "x2": 3.4,
+        "y2": 4.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "bed2_top_exposed",
+        "x1": 3.4,
+        "y1": 4.4,
+        "x2": 5.0,
+        "y2": 4.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "bed3_left",
+        "x1": 0.0,
+        "y1": 4.4,
+        "x2": 0.0,
+        "y2": 7.7,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "bed3_right",
+        "x1": 3.4,
+        "y1": 4.4,
+        "x2": 3.4,
+        "y2": 7.7,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "bed3_top_shared",
+        "x1": 0.0,
+        "y1": 7.7,
+        "x2": 3.3,
+        "y2": 7.7,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "bed3_top_exposed",
+        "x1": 3.3,
+        "y1": 7.7,
+        "x2": 3.4,
+        "y2": 7.7,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "bath_left",
+        "x1": 0.0,
+        "y1": 7.7,
+        "x2": 0.0,
+        "y2": 10.1,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "bath_right",
+        "x1": 3.3,
+        "y1": 7.7,
+        "x2": 3.3,
+        "y2": 10.1,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "bath_top",
+        "x1": 0.0,
+        "y1": 10.1,
+        "x2": 3.3,
+        "y2": 10.1,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "bed4_left",
+        "x1": 0.0,
+        "y1": 10.1,
+        "x2": 0.0,
+        "y2": 13.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "bed4_right",
+        "x1": 3.3,
+        "y1": 10.1,
+        "x2": 3.3,
+        "y2": 13.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "bed4_top_shared",
+        "x1": 0.0,
+        "y1": 13.4,
+        "x2": 3.0,
+        "y2": 13.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "bed4_top_exposed",
+        "x1": 3.0,
+        "y1": 13.4,
+        "x2": 3.3,
+        "y2": 13.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "kitchen_left",
+        "x1": 0.0,
+        "y1": 13.4,
+        "x2": 0.0,
+        "y2": 17.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "kitchen_right",
+        "x1": 3.0,
+        "y1": 13.4,
+        "x2": 3.0,
+        "y2": 17.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "kitchen_top",
+        "x1": 0.0,
+        "y1": 17.3,
+        "x2": 3.0,
+        "y2": 17.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "laundry_left",
+        "x1": 0.0,
+        "y1": 17.3,
+        "x2": 0.0,
+        "y2": 19.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "laundry_right",
+        "x1": 3.0,
+        "y1": 17.3,
+        "x2": 3.0,
+        "y2": 19.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "laundry_top",
+        "x1": 0.0,
+        "y1": 19.4,
+        "x2": 3.0,
+        "y2": 19.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "ensuite_left",
+        "x1": 0.0,
+        "y1": 19.4,
+        "x2": 0.0,
+        "y2": 23.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "ensuite_right",
+        "x1": 3.2,
+        "y1": 19.4,
+        "x2": 3.2,
+        "y2": 23.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "ensuite_top",
+        "x1": 0.0,
+        "y1": 23.3,
+        "x2": 3.2,
+        "y2": 23.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "ensuite_bottom_exposed",
+        "x1": 3.0,
+        "y1": 19.4,
+        "x2": 3.2,
+        "y2": 19.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "master_top",
+        "x1": 3.2,
+        "y1": 23.3,
+        "x2": 8.0,
+        "y2": 23.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "master_right",
+        "x1": 8.0,
+        "y1": 19.4,
+        "x2": 8.0,
+        "y2": 23.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "master_bottom_shared",
+        "x1": 4.0,
+        "y1": 19.4,
+        "x2": 8.0,
+        "y2": 19.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "master_bottom_exposed",
+        "x1": 3.2,
+        "y1": 19.4,
+        "x2": 4.0,
+        "y2": 19.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "dining_right",
+        "x1": 8.0,
+        "y1": 16.0,
+        "x2": 8.0,
+        "y2": 19.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "dining_left",
+        "x1": 4.0,
+        "y1": 16.0,
+        "x2": 4.0,
+        "y2": 19.4,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "dining_bottom_shared",
+        "x1": 4.3,
+        "y1": 16.0,
+        "x2": 8.0,
+        "y2": 16.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "dining_bottom_exposed",
+        "x1": 4.0,
+        "y1": 16.0,
+        "x2": 4.3,
+        "y2": 16.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "living_right",
+        "x1": 8.0,
+        "y1": 8.5,
+        "x2": 8.0,
+        "y2": 16.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "living_left",
+        "x1": 4.3,
+        "y1": 8.5,
+        "x2": 4.3,
+        "y2": 16.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "living_bottom_shared",
+        "x1": 5.0,
+        "y1": 8.5,
+        "x2": 8.0,
+        "y2": 8.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "living_bottom_exposed",
+        "x1": 4.3,
+        "y1": 8.5,
+        "x2": 5.0,
+        "y2": 8.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "entry_right",
+        "x1": 8.0,
+        "y1": 4.4,
+        "x2": 8.0,
+        "y2": 8.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "entry_bottom",
+        "x1": 5.0,
+        "y1": 4.4,
+        "x2": 8.0,
+        "y2": 4.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      }
+    ]
+  },
+  "method_E_lsd_reconstructed": {
+    "description": "LSD-detected positions, manually reconstructed walls (right=8.0)",
+    "walls": [
+      {
+        "name": "wall_ext_left",
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 22.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_top",
+        "x1": 0.0,
+        "y1": 22.5,
+        "x2": 8.0,
+        "y2": 22.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_upper",
+        "x1": 8.0,
+        "y1": 22.5,
+        "x2": 8.0,
+        "y2": 7.7,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_notch",
+        "x1": 8.0,
+        "y1": 7.7,
+        "x2": 4.4,
+        "y2": 7.7,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_bed2_upper",
+        "x1": 4.4,
+        "y1": 7.7,
+        "x2": 4.4,
+        "y2": 5.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_top",
+        "x1": 4.4,
+        "y1": 5.6,
+        "x2": 6.5,
+        "y2": 5.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_right",
+        "x1": 6.5,
+        "y1": 5.6,
+        "x2": 6.5,
+        "y2": 3.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_bottom",
+        "x1": 6.5,
+        "y1": 3.4,
+        "x2": 4.4,
+        "y2": 3.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_bed2_lower",
+        "x1": 4.4,
+        "y1": 3.4,
+        "x2": 4.4,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bottom",
+        "x1": 4.4,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_int_bed2_top",
+        "x1": 0.0,
+        "y1": 5.0,
+        "x2": 4.4,
+        "y2": 5.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_spine",
+        "x1": 3.4,
+        "y1": 5.0,
+        "x2": 3.4,
+        "y2": 13.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed3_top",
+        "x1": 0.0,
+        "y1": 8.3,
+        "x2": 3.4,
+        "y2": 8.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bath_top",
+        "x1": 0.0,
+        "y1": 10.5,
+        "x2": 3.4,
+        "y2": 10.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed4_top",
+        "x1": 0.0,
+        "y1": 13.8,
+        "x2": 3.4,
+        "y2": 13.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_kitchen_top",
+        "x1": 0.0,
+        "y1": 16.8,
+        "x2": 3.9,
+        "y2": 16.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ldry_top",
+        "x1": 0.0,
+        "y1": 18.6,
+        "x2": 3.0,
+        "y2": 18.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_master_bottom",
+        "x1": 3.0,
+        "y1": 18.6,
+        "x2": 8.0,
+        "y2": 18.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ens_div",
+        "x1": 2.4,
+        "y1": 18.6,
+        "x2": 2.4,
+        "y2": 22.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_living_dining",
+        "x1": 3.4,
+        "y1": 15.2,
+        "x2": 8.0,
+        "y2": 15.2,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      }
+    ]
+  },
+  "method_F_skeleton_reconstructed": {
+    "description": "Skeleton-detected positions, manually reconstructed walls (right=8.1)",
+    "walls": [
+      {
+        "name": "wall_ext_left",
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 22.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_top",
+        "x1": 0.0,
+        "y1": 22.5,
+        "x2": 8.1,
+        "y2": 22.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_upper",
+        "x1": 8.1,
+        "y1": 22.5,
+        "x2": 8.1,
+        "y2": 7.7,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_notch",
+        "x1": 8.1,
+        "y1": 7.7,
+        "x2": 4.4,
+        "y2": 7.7,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_bed2_upper",
+        "x1": 4.4,
+        "y1": 7.7,
+        "x2": 4.4,
+        "y2": 5.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_top",
+        "x1": 4.4,
+        "y1": 5.6,
+        "x2": 6.5,
+        "y2": 5.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_right",
+        "x1": 6.5,
+        "y1": 5.6,
+        "x2": 6.5,
+        "y2": 3.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_bottom",
+        "x1": 6.5,
+        "y1": 3.4,
+        "x2": 4.4,
+        "y2": 3.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_bed2_lower",
+        "x1": 4.4,
+        "y1": 3.4,
+        "x2": 4.4,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bottom",
+        "x1": 4.4,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_int_bed2_top",
+        "x1": 0.0,
+        "y1": 5.5,
+        "x2": 4.4,
+        "y2": 5.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_spine",
+        "x1": 3.5,
+        "y1": 5.5,
+        "x2": 3.5,
+        "y2": 13.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed3_top",
+        "x1": 0.0,
+        "y1": 7.7,
+        "x2": 3.5,
+        "y2": 7.7,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bath_top",
+        "x1": 0.0,
+        "y1": 9.6,
+        "x2": 3.5,
+        "y2": 9.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed4_top",
+        "x1": 0.0,
+        "y1": 12.9,
+        "x2": 3.5,
+        "y2": 12.9,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_kitchen_top",
+        "x1": 0.0,
+        "y1": 16.9,
+        "x2": 3.9,
+        "y2": 16.9,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ldry_top",
+        "x1": 0.0,
+        "y1": 18.6,
+        "x2": 3.0,
+        "y2": 18.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_master_bottom",
+        "x1": 3.0,
+        "y1": 18.6,
+        "x2": 8.1,
+        "y2": 18.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ens_div",
+        "x1": 2.3,
+        "y1": 18.6,
+        "x2": 2.3,
+        "y2": 22.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_living_dining",
+        "x1": 3.5,
+        "y1": 15.2,
+        "x2": 8.1,
+        "y2": 15.2,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      }
+    ]
+  },
+  "method_G_hybrid_lsd_corrected": {
+    "description": "Current data + LSD right wall correction (7.1\u21926.5)",
+    "walls": [
+      {
+        "name": "wall_ext_left_bed2",
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 5.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bed3",
+        "x1": 0.0,
+        "y1": 5.0,
+        "x2": 0.0,
+        "y2": 8.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bath",
+        "x1": 0.0,
+        "y1": 8.3,
+        "x2": 0.0,
+        "y2": 10.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bed4",
+        "x1": 0.0,
+        "y1": 10.5,
+        "x2": 0.0,
+        "y2": 13.8,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_kitchen_bay",
+        "x1": 0.0,
+        "y1": 13.8,
+        "x2": 0.0,
+        "y2": 15.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bay_out",
+        "x1": 0.0,
+        "y1": 15.0,
+        "x2": -0.6,
+        "y2": 15.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bay_flat",
+        "x1": -0.6,
+        "y1": 15.4,
+        "x2": -0.6,
+        "y2": 16.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bay_in",
+        "x1": -0.6,
+        "y1": 16.4,
+        "x2": 0.0,
+        "y2": 16.8,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_ldry",
+        "x1": 0.0,
+        "y1": 16.8,
+        "x2": 0.0,
+        "y2": 18.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_ens",
+        "x1": 0.0,
+        "y1": 18.6,
+        "x2": 0.0,
+        "y2": 22.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_top",
+        "x1": 0.0,
+        "y1": 22.5,
+        "x2": 6.5,
+        "y2": 22.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_master",
+        "x1": 6.5,
+        "y1": 22.5,
+        "x2": 6.5,
+        "y2": 18.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_dining",
+        "x1": 6.5,
+        "y1": 18.6,
+        "x2": 6.5,
+        "y2": 15.2,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_living",
+        "x1": 6.5,
+        "y1": 15.2,
+        "x2": 6.5,
+        "y2": 7.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_notch",
+        "x1": 6.5,
+        "y1": 7.5,
+        "x2": 4.4,
+        "y2": 7.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bed2_right_upper",
+        "x1": 4.4,
+        "y1": 7.5,
+        "x2": 4.4,
+        "y2": 5.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_top",
+        "x1": 4.4,
+        "y1": 5.6,
+        "x2": 6.2,
+        "y2": 5.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_right",
+        "x1": 6.2,
+        "y1": 5.6,
+        "x2": 6.2,
+        "y2": 3.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_bottom",
+        "x1": 6.2,
+        "y1": 3.3,
+        "x2": 4.4,
+        "y2": 3.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bed2_right_lower",
+        "x1": 4.4,
+        "y1": 3.3,
+        "x2": 4.4,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bottom",
+        "x1": 4.4,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_int_bed2_top",
+        "x1": 0.0,
+        "y1": 5.0,
+        "x2": 4.4,
+        "y2": 5.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed3_top",
+        "x1": 0.0,
+        "y1": 8.3,
+        "x2": 3.4,
+        "y2": 8.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bath_top",
+        "x1": 0.0,
+        "y1": 10.5,
+        "x2": 3.4,
+        "y2": 10.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed4_top",
+        "x1": 0.0,
+        "y1": 13.8,
+        "x2": 3.4,
+        "y2": 13.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_kitchen_top",
+        "x1": 0.0,
+        "y1": 16.8,
+        "x2": 3.9,
+        "y2": 16.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ldry_top",
+        "x1": 0.0,
+        "y1": 18.6,
+        "x2": 3.0,
+        "y2": 18.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_master_bottom",
+        "x1": 3.0,
+        "y1": 18.6,
+        "x2": 6.5,
+        "y2": 18.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ens_wir_div",
+        "x1": 2.4,
+        "y1": 18.6,
+        "x2": 2.4,
+        "y2": 22.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_spine_beds",
+        "x1": 3.4,
+        "y1": 5.0,
+        "x2": 3.4,
+        "y2": 13.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_living_dining_div",
+        "x1": 3.4,
+        "y1": 15.2,
+        "x2": 6.5,
+        "y2": 15.2,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      }
+    ]
+  },
+  "method_H_current_right8": {
+    "description": "Current data + Gemini right wall correction (7.1\u21928.0)",
+    "walls": [
+      {
+        "name": "wall_ext_left_bed2",
+        "x1": 0.0,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 5.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bed3",
+        "x1": 0.0,
+        "y1": 5.0,
+        "x2": 0.0,
+        "y2": 8.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bath",
+        "x1": 0.0,
+        "y1": 8.3,
+        "x2": 0.0,
+        "y2": 10.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bed4",
+        "x1": 0.0,
+        "y1": 10.5,
+        "x2": 0.0,
+        "y2": 13.8,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_kitchen_bay",
+        "x1": 0.0,
+        "y1": 13.8,
+        "x2": 0.0,
+        "y2": 15.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bay_out",
+        "x1": 0.0,
+        "y1": 15.0,
+        "x2": -0.6,
+        "y2": 15.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bay_flat",
+        "x1": -0.6,
+        "y1": 15.4,
+        "x2": -0.6,
+        "y2": 16.4,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_bay_in",
+        "x1": -0.6,
+        "y1": 16.4,
+        "x2": 0.0,
+        "y2": 16.8,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_ldry",
+        "x1": 0.0,
+        "y1": 16.8,
+        "x2": 0.0,
+        "y2": 18.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_left_ens",
+        "x1": 0.0,
+        "y1": 18.6,
+        "x2": 0.0,
+        "y2": 22.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_top",
+        "x1": 0.0,
+        "y1": 22.5,
+        "x2": 8.0,
+        "y2": 22.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_master",
+        "x1": 8.0,
+        "y1": 22.5,
+        "x2": 8.0,
+        "y2": 18.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_dining",
+        "x1": 8.0,
+        "y1": 18.6,
+        "x2": 8.0,
+        "y2": 15.2,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_right_living",
+        "x1": 8.0,
+        "y1": 15.2,
+        "x2": 8.0,
+        "y2": 7.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_notch",
+        "x1": 8.0,
+        "y1": 7.5,
+        "x2": 4.4,
+        "y2": 7.5,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bed2_right_upper",
+        "x1": 4.4,
+        "y1": 7.5,
+        "x2": 4.4,
+        "y2": 5.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_top",
+        "x1": 4.4,
+        "y1": 5.6,
+        "x2": 6.2,
+        "y2": 5.6,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_right",
+        "x1": 6.2,
+        "y1": 5.6,
+        "x2": 6.2,
+        "y2": 3.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_entry_bottom",
+        "x1": 6.2,
+        "y1": 3.3,
+        "x2": 4.4,
+        "y2": 3.3,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bed2_right_lower",
+        "x1": 4.4,
+        "y1": 3.3,
+        "x2": 4.4,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_ext_bottom",
+        "x1": 4.4,
+        "y1": 0.0,
+        "x2": 0.0,
+        "y2": 0.0,
+        "thickness": 0.2,
+        "wall_type": "external"
+      },
+      {
+        "name": "wall_int_bed2_top",
+        "x1": 0.0,
+        "y1": 5.0,
+        "x2": 4.4,
+        "y2": 5.0,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed3_top",
+        "x1": 0.0,
+        "y1": 8.3,
+        "x2": 3.4,
+        "y2": 8.3,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bath_top",
+        "x1": 0.0,
+        "y1": 10.5,
+        "x2": 3.4,
+        "y2": 10.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_bed4_top",
+        "x1": 0.0,
+        "y1": 13.8,
+        "x2": 3.4,
+        "y2": 13.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_kitchen_top",
+        "x1": 0.0,
+        "y1": 16.8,
+        "x2": 3.9,
+        "y2": 16.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ldry_top",
+        "x1": 0.0,
+        "y1": 18.6,
+        "x2": 3.0,
+        "y2": 18.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_master_bottom",
+        "x1": 3.0,
+        "y1": 18.6,
+        "x2": 8.0,
+        "y2": 18.6,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_ens_wir_div",
+        "x1": 2.4,
+        "y1": 18.6,
+        "x2": 2.4,
+        "y2": 22.5,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_spine_beds",
+        "x1": 3.4,
+        "y1": 5.0,
+        "x2": 3.4,
+        "y2": 13.8,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      },
+      {
+        "name": "wall_int_living_dining_div",
+        "x1": 3.4,
+        "y1": 15.2,
+        "x2": 8.0,
+        "y2": 15.2,
+        "thickness": 0.1,
+        "wall_type": "internal"
+      }
+    ]
+  }
+}
